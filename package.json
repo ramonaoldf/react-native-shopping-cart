@@ -22,7 +22,7 @@
     "@ui-kitten/eva-icons": "^5.0.0-alpha.1",
     "add": "^2.0.6",
     "react": "16.11.0",
-    "react-native": "0.62.2",
+    "react-native": "0.89.1",
     "react-native-gesture-handler": "^1.6.1",
     "react-native-keyboard-aware-scroll-view": "^0.9.1",
     "react-native-reanimated": "^1.8.0",
